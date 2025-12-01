@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Cream Website</title>
+    <style>
+        body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #ff6b8b, #ff8eb3);
+    color:white;
+}
+
+/* NAVBAR */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo-img{
+    width:200px;
+}
+
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:white;
+    font-size:15px;
+}
+
+.buy-btn{
+    background:white;
+    color:#d30c3c;
+    padding:10px 22px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+
+/* HERO SECTION */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px 60px;
+}
+
+.hero-left h1{
+    font-size:48px;
+    font-weight:900;
+    line-height:1.2;
+}
+
+.hero-left span{
+    color:#8c001a;
+}
+
+.btn-group{
+    margin-top:20px;
+}
+
+.prod{
+    background:#6e0014;
+    color:white;
+    padding:10px 28px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    margin-right:10px;
+}
+
+.how{
+    background:white;
+    color:#ff4c7b;
+    padding:10px 28px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+/* LEFT – MILK IMAGE + BIO ECO */
+.milk-box{
+    margin-top:40px;
+    position:relative;
+}
+
+.milk-img{
+    width:140px;
+    position:relative;
+    z-index:3;
+}
+
+.bio{
+    position:absolute;
+    top:15px;
+    left:10px;
+    color:white;
+    font-size:45px;
+    font-weight:900;
+    line-height:37px;
+    opacity:0.8;
+    z-index:1;
+}
+
+
+/* CENTER ICE CREAM */
+.hero-center{
+    position: relative;
+}
+
+
+.circle{
+    width:380px;
+    height:380px;
+    background:#ff5b79;
+    border-radius:50%;
+    position:absolute;
+    top:-30px;
+    left:-40px;
+}
+
+.ice{
+    width:260px;
+    position:relative;
+    z-index:10;
+}
+
+
+/* RIGHT STATS */
+.hero-right{
+    display:flex;
+    flex-direction:column;
+    gap:50px;
+}
+
+.stat h2{
+    font-size:45px;
+    margin:0;
+}
+
+.stat p{
+    margin:0;
+    font-size:18px;
+}
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">
+            <img src="./logo 1.png" class="logo-img">
+            
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About us</a>
+            <a href="#">How it’s made?</a>
+            <a href="#">Our products</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <button class="buy-btn">Buy now</button>
+    </header>
+
+    
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <!-- LEFT AREA -->
+        <div class="hero-left">
+            <h1>ICE CREAM <br> MADE WITH <br> <span>PASSION</span></h1>
+
+            <div class="btn-group">
+                <button class="prod">Products</button>
+                <button class="how">How it’s made?</button>
+            </div>
+
+            <div class="milk-box">
+                <img src="milk.png" class="milk-img">
+                <h2 class="bio">BIO <br> ECO</h2>
+            </div>
+        </div>
+
+
+        <!-- CENTER IMAGE -->
+        <div class="hero-center">
+            <div class="circle"></div>
+            <div id="mypic"><img src="./mainIcecream.png" class="ice"></div>
+        </div>
+
+
+        <!-- RIGHT SIDE STATS -->
+        <div class="hero-right">
+            <div class="stat">
+                <h2>16</h2>
+                <p>cafes</p>
+            </div>
+
+            <div class="stat">
+                <h2>23</h2>
+                <p>food trucks</p>
+            </div>
+        </div>
+
+    </section>
+
+</body>
+</html>
+
+
+ 
